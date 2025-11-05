@@ -1,0 +1,48 @@
+@font-face {
+  font-family: "iconfont"; /* Project id  */
+  src: url('iconfont.ttf?t=1762350474749') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-steak:before {
+  content: "\e66e";
+}
+
+.icon-soda:before {
+  content: "\e6fe";
+}
+
+.icon-tubiao-:before {
+  content: "\e60d";
+}
+
+.icon-kaojichi:before {
+  content: "\e641";
+}
+
+.icon-natiecai:before {
+  content: "\e70e";
+}
+
+.icon-icecream:before {
+  content: "\f940";
+}
+
+.icon-chengzhi:before {
+  content: "\e62f";
+}
+
+.icon-shutiao:before {
+  content: "\e672";
+}
+
+.icon-a-20230816meishitubiao_jiancan-danbaofan:before {
+  content: "\e60c";
+}
