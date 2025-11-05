@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>李玥儿</title>
+    <link rel="stylesheet" href="./font_2muex6sjk36/iconfont.css">
+    <style>
+        *{
+            list-style: none;
+            text-decoration: none;
+            font-size: 20px;
+            color: black;
+            padding: 0px;
+        }
+        a{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 5px;
+        }
+        .yijihezi{
+            display: flex;
+            justify-content: center;
+            align-items: center;           
+        }
+        .yijiliebiao>li{
+            width: 110px;
+            height: 40px;
+            background-color: #c6ebff;
+            margin: 5px 0px;
+            border-radius: 8px;    
+        }
+        .erjihezi{
+            background-color: rgb(255, 216, 224);
+            width: 470px;
+            position: relative;
+            left: 120px;
+            top: -40px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            display: none; 
+        }
+        .erjiliebiao{
+            display: flex;
+            flex-direction: row;
+        }
+        html,body{
+            width: 100%;
+            height: 100%;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: row;
+            margin: 0px;
+        }
+        .yijiliebiao>li:hover>.erjihezi{
+            display: block; 
+        }
+        .iconfont{
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="yijihezi">
+        <ul class="yijiliebiao">
+            <li>
+                <a href="">喝点什么</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="" class="iconfont icon-natiecai">暖姜花茶拿铁</a></li>
+                        <li><a href="" class="iconfont icon-soda">玫瑰荔枝气泡水</a></li>
+                        <li><a href="" class="iconfont icon-chengzhi">橘子海气泡水</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="">主食吃好</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="" class="iconfont icon-a-20230816meishitubiao_jiancan-danbaofan">咖喱牛腩蛋包饭</a></li>
+                        <li><a href="" class="iconfont icon-steak">黑胡椒牛排</a></li>
+                        <li><a href="" class="iconfont icon-tubiao-">番茄虾仁意面</a></li>
+                    </ul>
+                </div>
+            </li>
+            <li>
+                <a href="">来点小食</a>
+                <div class="erjihezi">
+                    <ul class="erjiliebiao">
+                        <li><a href="" class="iconfont icon-kaojichi">奥尔良香烤鸡翅</a></li>
+                        <li><a href="" class="iconfont icon-shutiao">脆脆薯条</a></li>
+                        <li><a href="" class="iconfont icon-icecream">三球冰淇淋</a></li>
+                    </ul>
+                </div>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>

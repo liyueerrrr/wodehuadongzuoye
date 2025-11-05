@@ -1,0 +1,72 @@
+{
+  "id": "",
+  "name": "",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "5072232",
+      "name": "牛排",
+      "font_class": "steak",
+      "unicode": "e66e",
+      "unicode_decimal": 58990
+    },
+    {
+      "icon_id": "5218218",
+      "name": "汽水soda",
+      "font_class": "soda",
+      "unicode": "e6fe",
+      "unicode_decimal": 59134
+    },
+    {
+      "icon_id": "5220905",
+      "name": "意面",
+      "font_class": "tubiao-",
+      "unicode": "e60d",
+      "unicode_decimal": 58893
+    },
+    {
+      "icon_id": "6504524",
+      "name": "烤鸡翅",
+      "font_class": "kaojichi",
+      "unicode": "e641",
+      "unicode_decimal": 58945
+    },
+    {
+      "icon_id": "8000414",
+      "name": "拿铁彩",
+      "font_class": "natiecai",
+      "unicode": "e70e",
+      "unicode_decimal": 59150
+    },
+    {
+      "icon_id": "8964534",
+      "name": "ice cream 3",
+      "font_class": "icecream",
+      "unicode": "f940",
+      "unicode_decimal": 63808
+    },
+    {
+      "icon_id": "9018415",
+      "name": "橙汁",
+      "font_class": "chengzhi",
+      "unicode": "e62f",
+      "unicode_decimal": 58927
+    },
+    {
+      "icon_id": "35505098",
+      "name": "薯条",
+      "font_class": "shutiao",
+      "unicode": "e672",
+      "unicode_decimal": 58994
+    },
+    {
+      "icon_id": "37072886",
+      "name": "简餐-蛋包饭",
+      "font_class": "a-20230816meishitubiao_jiancan-danbaofan",
+      "unicode": "e60c",
+      "unicode_decimal": 58892
+    }
+  ]
+}
